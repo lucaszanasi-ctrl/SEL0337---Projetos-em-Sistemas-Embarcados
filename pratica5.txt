@@ -1,0 +1,982 @@
+    1  sudo passwd root
+    2  reboot
+    3  sudo raspi-config
+    4  sudo apt install neofetch
+    5  neofetch
+    6  sudo shutdown -h now
+    7  ipconfig
+    8  ifconfig
+    9  shutdown
+   10  sudo shutdown
+   11  shutdown -c
+   12  sudo shutdown now
+   13  ls
+   14  ls /mnt/
+   15  ls /media/sel/Kingston/
+   16  ls /media/sel/Kingston/Projetos\ em\ sistemas\ embarcados/Prática\ 2/
+   17  mkdir workjj
+   18  ls /media/sel/Kingston/Projetos\ em\ sistemas\ embarcados/Prática\ 2/
+   19  cp /media/sel/Kingston/Projetos\ em\ sistemas\ embarcados/Prática\ 2 ./workjj/
+   20  cp  -rf/media/sel/Kingston/Projetos\ em\ sistemas\ embarcados/Prática\ 2 ./workjj/
+   21  cp  -r media/sel/Kingston/Projetos\ em\ sistemas\ embarcados/Prática\ 2 ./workjj/
+   22  cp  -r  /media/sel/Kingston/Projetos\ em\ sistemas\ embarcados/Prática\ 2 ./workjj/
+   23  ls
+   24  cd workjj/
+   25  ls
+   26  rm
+   27  ls
+   28  cd Prática\ 2/
+   29  ls
+   30  locale
+   31  gpio
+   32  pinout
+   33  python3 contador_regressivo.py 
+   34  nano 
+   35  python3 contador_regressivo.py 
+   36  nano
+   37  pinout
+   38  nano
+   39  python3 contador_regressivo.py 
+   40  pinout
+   41  nano contador_regressivo.py 
+   42  python3 contador_regressivo.py 
+   43  nano contador_regressivo.py 
+   44  python3 contador_regressivo.py 
+   45  nano contador_regressivo.py 
+   46  python3 contador_regressivo.py 
+   47  nano contador_regressivo.py 
+   48  python3 contador_regressivo.py 
+   49  nano contador_regressivo.py 
+   50  python3 contador_regressivo.py 
+   51  nano contador_regressivo.py 
+   52  python3 contador_regressivo.py 
+   53  nano contador_regressivo.py 
+   54  python3 contador_regressivo.py 
+   55  nano contador_regressivo.py 
+   56  python3 contador_regressivo.py 
+   57  nano contador_regressivo.py 
+   58  python3 contador_regressivo.py 
+   59  nano contador_regressivo.py 
+   60  python3 contador_regressivo.py 
+   61  nano contador_regressivo.py 
+   62  python3 contador_regressivo.py 
+   63  > sudo rpi-update cac01bed1224743104cb2a4103605f269f207b1a
+   64  sudo rpi-update cac01bed1224743104cb2a4103605f269f207b1a
+   65  y
+   66  reboot
+   67  sudo reboot now
+   68  cd workjj
+   69  ls
+   70  cd Prática\ 2/
+   71  ls
+   72  python3 botao_ativador
+   73  nano botao_ativador
+   74  nano botao_ativador.py
+   75  pinout
+   76  nano botao_ativador.py
+   77  python3 botao_ativador
+   78  python3 botao_ativador.py
+   79  nano botao_ativador.py
+   80  python3 botao_ativador.py
+   81  nano botao_ativador.py
+   82  python3 botao_ativador.py
+   83  nano contador_regressivo.py 
+   84  nano 
+   85  nano contador_regressivo2.py
+   86  python3 botao_ativador.py
+   87  ls
+   88  touch pwm.py
+   89  nano pwm.py 
+   90  pinout
+   91  nano pwm.py 
+   92  python pwm.py 
+   93  nano pwm.py 
+   94  python pwm.py 
+   95  nano pwm.py 
+   96  python pwm.py 
+   97  nano pwm.py 
+   98  python pwm.py 
+   99  nano pwm.py 
+  100  python pwm.py 
+  101  cp * /media/sel/Kingston/Projetos\ em\ sistemas\ embarcados/Prática\ 2/
+  102  history > historico_comandos.txt
+  103  cat historico_comandos.txt 
+  104  cp * /media/sel/Kingston/Projetos\ em\ sistemas\ embarcados/Prática\ 2/
+  105  ls /media/sel/Kingston/Projetos\ em\ sistemas\ embarcados/Prática\ 2/
+  106  ls
+  107  cat sudo 
+  108  file sudo 
+  109  umount /media/sel/Kingston 
+  110  sudo shutdown now
+  111  sudo passwd root
+  112  reboot
+  113  ifconfig
+  114  sudo raspi-config
+  115  sudo apt install neofetch
+  116  pinout
+  117  sudo apt update
+  118  sudo apt upgrade
+  119  ifconfig
+  120  ip addr
+  121  nano arquivo.txt
+  122  cat ~/.bash_history >
+  123  cat ~/.bash_history 
+  124  sudo póweroff
+  125  sudo shutdown -h now
+  126  ls 
+  127  mkdir testeSSH
+  128  ls
+  129  cd 'testeSSH'
+  130  ifconfig
+  131  sudo rpi-updatecac01bed1224743104cb2a4103605f269f207b1a#6.1.54
+  132  sudo rpi-update cac01bed1224743104cb2a4103605f269f207b1a#6.1.54
+  133  history > pratica2.txt
+  134  ls
+  135  cat pratica2.txt 
+  136  root su
+  137  clc
+  138  neofetch
+  139  pinout
+  140  iconfig
+  141  ipconfig
+  142  ip addr
+  143  ls
+  144  history > pratica2.txt
+  145  ls
+  146  cat pratica2.txt 
+  147  ls
+  148  cd workjj/
+  149  ls
+  150  cd Prática\ 2/
+  151  ls
+  152  cd ..
+  153  ls
+  154  PINOUT
+  155  pinout
+  156  ls
+  157  python PWM_sensor.py
+  158  cat PWM_sensor.py 
+  159  python PWM_sensor.py
+  160  pinout
+  161  nano PWM_sensor.py 
+  162  python PWM_sensor.py
+  163  nano PWM_sensor.py 
+  164  python PWM_sensor.py
+  165  nano PWM_sensor.py 
+  166  python PWM_sensor.py
+  167  nano PWM_sensor.py 
+  168  python PWM_sensor.py
+  169  pinout
+  170  python PWM_sensor.py
+  171  nano
+  172  nano PWM_sensor.py 
+  173  python PWM_sensor.py
+  174  cd ..
+  175  cp -r workjj/ /media/sel/Kingston/Projetos\ em\ sistemas\ embarcados/Prática\ 2/
+  176  p -r workjj/ /media/sel/Kingston/Projetos\ em\ sistemas\ embarcados/Prática\ 2/
+  177  cp -r workjj//PWM_sensor.py  media/sel/Kingston/Projetos\ em\ sistemas\ embarcados/Prática\ 2/
+  178  cp -workjj//PWM_sensor.py  media/sel/Kingston/Projetos\ em\ sistemas\ embarcados/Prática\ 2/
+  179  cp -orkjj//WM_sensor.py  media/sel/Kingston/Projetos\ em\ sistemas\ embarcados/Prática\ 2/
+  180  cp qorkjj//WM_sensor.py  media/sel/Kingston/Projetos\ em\ sistemas\ embarcados/Prática\ 2/
+  181  cp wrkjj//WM_sensor.py  media/sel/Kingston/Projetos\ em\ sistemas\ embarcados/Prática\ 2/
+  182  cp wrkjj/WM_sensor.py  media/sel/Kingston/Projetos\ em\ sistemas\ embarcados/Prática\ 2/
+  183  cp workjj/WM_sensor.py  media/sel/Kingston/Projetos\ em\ sistemas\ embarcados/Prática\ 2/
+  184  cp workjj/PWM_sensor.py /media/sel/Kingston/Projetos\ em\ sistemas\ embarcados/Prática\ 2/
+  185  sudo shutdown now
+  186  pip --version
+  187  sudo apt install python3-venv -y
+  188  python3 -m venv 4461
+  189  source 4461/bin/activate
+  190  python
+  191  cd 4461
+  192  ls
+  193  pip freeze
+  194  cd ..
+  195  pip freeze
+  196  deactivate
+  197  cd 4461
+  198  pip freeze
+  199  cd ..
+  200  source 4461/bin/activate
+  201  pip3 install<> gpiozero 
+  202  pip3 install<gpiozero> 
+  203  pip3 install gpiozero
+  204  pip3 install RPi.GPIO
+  205  pip3 install lgpio
+  206  pip freeze
+  207  pinout
+  208  nano blink_gpiozero.py
+  209  python3 blink_gpiozero.py 
+  210  cd 4461
+  211  nano blink_rpigpio.py
+  212  python3 blink_rpigpio.py 
+  213  cd ..
+  214  python3 blink_gpiozero.py 
+  215  cd 4461
+  216  python3 blink_rpigpio.py 
+  217  nano button_rpigpio.py
+  218  deactivate
+  219  cd ..
+  220  ls
+  221  history
+  222  ls
+  223  nano pratica3.txt
+  224  history > pratica3.txt
+  225  cat pratica3.txt
+  226  ls
+  227  sudo apt update
+  228  ls
+  229  cd workjj/
+  230  ls
+  231  pinout
+  232  ls
+  233  sourls
+  234  ls
+  235  cd Prática\ 2/
+  236  ls
+  237  python3
+  238  cd ..
+  239  ls
+  240  cd embarcados/workjj/Prática\ 2/AV/
+  241  ls
+  242  cd ..
+  243  ls
+  244  python3 exemplo_multithreaded.py 
+  245  nano exemplo_multithreaded.py 
+  246  python3 exemplo_multithreaded.py 
+  247  nano exemplo_multithreaded.py 
+  248  python3 exemplo_multithreaded.py 
+  249  sudo i2cdetect -y 1
+  250  sudo raspi-config 
+  251  sudo i2cdetect -y 1
+  252  man i2cdetect
+  253  pinout
+  254  man i2cdetect
+  255  sudo i2cdetect -y 1
+  256  pinout
+  257  sudo i2cdetect -y 1
+  258  ls
+  259  cd workjj/
+  260  ls
+  261  mkdir pratica3
+  262  cd pratica3/
+  263  ls
+  264  touch i2c.py
+  265  nano i2c.py 
+  266  python i2c.py
+  267  nano i2c.py 
+  268  python i2c.py
+  269  nano i2c.py 
+  270  python i2c.py
+  271  hisory > comandos_pt1.txt
+  272  history > comandos_pt1.txt
+  273  cat comandos_pt1.txt 
+  274  cd ..
+  275  cp -r pratica3/ /media/sel/Kingston/Projetos\ em\ sistemas\ embarcados/
+  276  ls /media/sel/Kingston/Projetos\ em\ sistemas\ embarcados/
+  277  sudo shutdown now
+  278  ls
+  279  pinout
+  280  cd workjj/
+  281  ls
+  282  cd pratica3/
+  283  ls
+  284  nano i2c.py 
+  285  python3 i2c.py 
+  286  0
+  287  python3 i2c.py 
+  288  nano i2c.py 
+  289  python3 i2c.py 
+  290  nano i2c.py 
+  291  python3 i2c.py 
+  292  r
+  293  python3 i2c.py 
+  294  nano i2c.py 
+  295  python3 i2c.py 
+  296  nano i2c.py 
+  297  python3 i2c.py 
+  298  nano i2c.py 
+  299  python3 i2c.py 
+  300  python
+  301  nano i2c.py 
+  302  python3 i2c.py 
+  303  nano i2c.py 
+  304  python3 i2c.py 
+  305  history
+  306  python3 i2c.py >> output_i2c.py
+  307  cat output_i2c.py 
+  308  python3 i2c.py 
+  309  r
+  310  python3 i2c.py 
+  311  nano i2c.py 
+  312  inout
+  313  pintou
+  314  pinout
+  315  ls
+  316  touch spi.py
+  317  nano spi.py 
+  318  python spi.py 
+  319  nano spi.py 
+  320  python spi.py 
+  321  nano spi.py 
+  322  pip install mfrc522
+  323  cd ..
+  324  ls
+  325  cd embarcados/
+  326  ls
+  327  cd workjj/
+  328  ls
+  329  cd ..
+  330  cd pratica3
+  331  python3 -m venv ./venv
+  332  python3 -m venv ./venv/
+  333  ls
+  334  source venv/bin/activate
+  335  pip install mfrc522
+  336  python spi.py 
+  337  sudo raspi-config
+  338  python spi.py 
+  339  pinout
+  340  python spi.py 
+  341  ls
+  342  nano spi.py
+  343  pinout
+  344  nano spi.py
+  345  pinout
+  346  nano spi.py
+  347  python spi.py 
+  348  nano spi.py
+  349  python spi.py 
+  350  nano spi.py
+  351  python spi.py 
+  352  nano spi.py
+  353  python
+  354  python spi.py 
+  355  nano spi.py
+  356  python spi.py 
+  357  nano spi.py
+  358  pinout
+  359  nano spi.py
+  360  python spi.py 
+  361  nano spi.py
+  362  python spi.py 
+  363  cp -r ./workjj/pratica3/ /media/sel/Kingston/Projetos\ em\ sistemas\ embarcados/
+  364  ls /media/sel/Kingston/Projetos\ em\ sistemas\ embarcados/
+  365  ls /media/sel/Kingston/Projetos\ em\ sistemas\ embarcados/pratica
+  366  ls /media/sel/Kingston/Projetos\ em\ sistemas\ embarcados/pratica3/
+  367  sudo shutdown now
+  368  ls
+  369  cd dermat
+  370  ls
+  371  nano LED.py
+  372  ls
+  373  python Led.py
+  374  python LED.py
+  375  nano LED.py
+  376  python LED.py
+  377  nano LED.py
+  378  python LED.py
+  379  nano LED.py
+  380  python LED.py
+  381  nano LED.py
+  382  python LED.py
+  383  nano LED.py
+  384  python LED.py
+  385  nano LED.py
+  386  python LED.py
+  387  nano LED.py
+  388  python LED.py
+  389  nano LED.py
+  390  python LED.py
+  391  nano LED.py
+  392  python LED.py
+  393  nano LED.py
+  394  python LED.py
+  395  nano LED.py
+  396  python LED.py
+  397  nano LED.py
+  398  python LED.py
+  399  nano LED.py
+  400  python LED.py
+  401  nano LED.py
+  402  python LED.py
+  403  ls
+  404  python blink_gpiozero.py
+  405  python blink_RPiGPIO.py
+  406  python LED.py
+  407  python blink_RPiGPIO.py
+  408  python blink_gpiozero.py
+  409  python blink_RPiGPIO.py
+  410  python blink_gpiozero.py
+  411  nano LED.py
+  412  python LED.py
+  413  python blink_gpiozero.py
+  414  python blink_RPiGPIO.py
+  415  python LED.py
+  416  nano blink_RPiGPIO.py
+  417  nano LED.py
+  418  python LED.py
+  419  nano blink_RPiGPIO.py
+  420  python blink_RPiGPIO.py
+  421  python LED.py
+  422  nano LED.py
+  423  python LED.py
+  424  nano LED.py
+  425  python LED.py
+  426  nano LED.py
+  427  python blink_RPiGPIO.py
+  428  nano LED.py
+  429  cd
+  430  ls
+  431  cd documents
+  432  cd Documents
+  433  ls
+  434  cd ..
+  435  mkdir Sel0337
+  436  ls
+  437  cd Sel0337
+  438  cd ..
+  439  cat pratica2.txt
+  440  cd ..
+  441  ls
+  442  cd sel
+  443  cd Sel0337
+  444  touch pwm_led.py
+  445  nano pwm_led.py
+  446  python pwm_led.py 
+  447  nano pwm_led.py
+  448  python pwm_led.py 
+  449  nano pytho
+  450  nano pwm_led.py
+  451  python pwm_led.py 
+  452  nano pwm_led.py
+  453  python pwm_led.py 
+  454  nano pwm_led.py
+  455  python pwm_led.py 
+  456  nano pwm_led.py
+  457  python pwm_led.py 
+  458  nano pwm_led.py
+  459  python pwm_led.py 
+  460  nano pwm_led.py
+  461  python pwm_led.py 
+  462  nano pwm_led.py
+  463  python pwm_led.py 
+  464  nano pwm_led.py
+  465  python pwm_led.py 
+  466  nano pwm_led.py
+  467  python pwm_led.py 
+  468  sudo reboot now
+  469  ls /dev/sd*
+  470  ls /dev/*
+  471  pinout
+  472  ls
+  473  cd workjj
+  474  mkdir pratica4
+  475  cd workjj
+  476  cd pratica
+  477  cd pratica4/
+  478  nano blink.sh
+  479  chmod +x blink.sh 
+  480  ./blink.sh 
+  481  chmod +x blink.sh 
+  482  ./blink.sh 
+  483  blink_sh.service
+  484  nano blink_sh.service
+  485  sudo cp blink.service /lib/systemd/system/
+  486  sudo cp blink_sh.service /lib/systemd/system/
+  487  sudo systemctl start blink
+  488  sudo systemctl start blink_sh
+  489  sudo systemctl status blink_sh
+  490  sudo systemctl status blink_sh > output_systemctl_status_blink_sh.txt
+  491  systemctl stop blink_sh.service 
+  492  ./blink.sh 
+  493  cp /media/sel/Kingston/Projetos\ em\ sistemas\ embarcados/Prática\ 2/contador_regressivo2.py ./
+  494  ls
+  495  nano contador_regressivo2.py 
+  496  ./contador_regressivo2.py 
+  497  nano ../pratica3/spi.py 
+  498  ./blink.sh 
+  499  pinout
+  500  nano ../pratica3/spi.py 
+  501  cp ./blink_sh.service card_reader.service
+  502  nano card_reader.service 
+  503  whereis
+  504  whereis python
+  505  nano card_reader.service 
+  506  python ../pratica3/spi.py 
+  507  source ../pratica3/venv/bin/activate
+  508  python ../pratica3/spi.py 
+  509  source ../pratica3/venv/bin/activate
+  510  exit
+  511  cd workjj/pratica4
+  512  sudo pip install mfrc522
+  513  pip3 install mfrc522
+  514  pip3 install mfrc522 --break-system-packages.
+  515  pip3 install mfrc522 --break-system-packages
+  516  source ../pratica3/venv/bin/activate
+  517  deactivate
+  518  python ../pratica3/spi.py 
+  519  nano ./card_reader.service 
+  520  sudo cp card_reader.service /lib/systemd/system/
+  521  sudo systemctl start card_reader.s     erv
+  522  sudo systemctl start card_reader.service
+  523  systemctl status card_reader
+  524  whoami
+  525  nano ./card_reader.service 
+  526  sudo systemctl restart card_reader.service
+  527  systemctl status card_reader
+  528  sudo pip3 install mfrc522 --break-system-packages
+  529  sudo systemctl restart card_reader.service
+  530  systemctl status card_reader
+  531  nano card_reader.service
+  532  cp blink.sh turn_off_led.sh
+  533  nano turn_off_led.sh
+  534  pinout
+  535  nano turn_off_led.sh
+  536  chmod +x turn_off_led.sh 
+  537  ./turn_off_led.sh 
+  538  chmod +x turn_off_led.sh 
+  539  ./turn_off_led.sh 
+  540  chmod +x turn_off_led.sh 
+  541  nano card_reader.service 
+  542  sudo cp card_reader.service /lib/systemd/system/
+  543  sudo systemctl start card_reader.service
+  544  systemctl daemon-reload
+  545  sudo systemctl restart card_reader.service
+  546  systemctl status card_reader
+  547  systemctl stop card_reader.service 
+  548  sudo systemctl restart card_reader.service
+  549  systemctl status card_reader
+  550  systemctl enable card_reader
+  551  sudo reboot noe
+  552  systemctl disable card_reader
+  553  sudo systemctl disable card_reader
+  554  cd workjj/
+  555  sudo systemctl disable card_reader
+  556  clear
+  557  sudo systemctl stop card_reader
+  558  cp -r ./pratica4/ /media/sel/Kingston/Projetos\ em\ sistemas\ embarcados/
+  559  ls /media/sel/Kingston/Projetos\ em\ sistemas\ embarcados/
+  560  ls /media/sel/Kingston/Projetos\ em\ sistemas\ embarcados/pratica4/
+  561  clear
+  562  sudo shutdown now
+  563  ls
+  564  cd dermat
+  565  nano reaction.py
+  566  ls
+  567  nano LED-PWM.py
+  568  nano reaction.py
+  569  ls
+  570  nano reaction.py
+  571  python reacton.py
+  572  python reaction.py
+  573  nano reaction.py
+  574  python reaction.py
+  575  nano reaction.py
+  576  python reaction.py
+  577  nano reaction.py
+  578  python reaction.py
+  579  nano reaction.py
+  580  python reaction.py
+  581  nano reaction.py
+  582  python reaction.py
+  583  nano reaction.py
+  584  python reaction.py
+  585  nano reaction.py
+  586  python reaction.py
+  587  nano reaction.py
+  588  python reaction.py
+  589  nano reaction.py
+  590  python reaction.py
+  591  nano reaction.py
+  592  python reaction.py
+  593  nano reaction.py
+  594  python reaction.py
+  595  nano reaction.py
+  596  python reaction.py
+  597  nano reaction.py
+  598  python reaction.py
+  599  nano reaction.py
+  600  python reaction.py
+  601  cd
+  602  cd dermat
+  603  ls
+  604  python reaction.py
+  605  nano reaction.py
+  606  python reaction.py
+  607  nano reaction.py
+  608  python reaction.py
+  609  nano reaction.py
+  610  python reaction.py
+  611  nano reaction.py
+  612  python reaction.py
+  613  nano reaction.py
+  614  python reaction.py
+  615  nano reaction.py
+  616  python reaction.py
+  617  nano reaction.py
+  618  python reaction.py
+  619  cd
+  620  top -p <PID>
+  621  top
+  622  top -p <2053>
+  623  top -p 2053
+  624  taskset -cp 2053
+  625  taskset -cp 0 2053
+  626  htop
+  627  taskset -cp 1 2054
+  628  htop
+  629  ps aux | grep python
+  630  top -p 2053
+  631  htop
+  632  ps aux | grep 2053
+  633  taskset -cp 2053
+  634  ps aux | grep python
+  635  taskset -cp 2120
+  636  taskset -cp 2 2120
+  637  taskset -cp 2120
+  638  taskset -cp 3 2119
+  639  ps aux | grep python
+  640  pstree 
+  641  top -p 2119
+  642  ps -eLf|grep 2119
+  643  ps -o
+  644  ps aux|grep python
+  645  taskset -cp 2119
+  646  taskset -cp 2120
+  647  ls
+  648  nano Sel0337
+  649  cat Sel0337
+  650  cd Sel0337
+  651  ls
+  652  nano pwm_led.py
+  653  cd ..
+  654  ls
+  655  source 4461/bin/activate
+  656  ls
+  657  cd Sel0337
+  658  pip freeze
+  659  touch  sensor_mov.py
+  660  ls
+  661  nano sensor_mov.py 
+  662  python sensor_mov.py 
+  663  nano sensor_mov.py 
+  664  python sensor_mov.py 
+  665  nano sensor_mov.py 
+  666  python sensor_mov.py 
+  667  nano sensor_mov.py 
+  668  python sensor_mov.py 
+  669  nano sensor_mov.py 
+  670  nano pwm_led.py 
+  671  touch pwm_led_thread
+  672  nanp pwm_led_thread 
+  673  nano pwm_led_thread 
+  674  rm pwm_led_thread 
+  675  ls
+  676  touch pwm_led_thread.py
+  677  nano pwm_led_thread.py 
+  678  rm pwm_led_thread.py 
+  679  ls
+  680  touch parte3.py
+  681  nano parte3.py 
+  682  python parte3.py 
+  683  nano parte3.py 
+  684  python parte3.py 
+  685  nano parte3.py 
+  686  python parte3.py 
+  687  nano pwm_led.py 
+  688  python parte3.py 
+  689  nano pwm_led.py 
+  690  nano parte3.py 
+  691  python parte3.py 
+  692  nano parte3.py 
+  693  python parte3.py 
+  694  nano parte3.py 
+  695  ls
+  696  cd dermat
+  697  ls
+  698  none act3.py
+  699  nano act3.py
+  700  python act3.py
+  701  ls
+  702  nano act3.py
+  703  python act3.py
+  704  nano act3.py
+  705  python act3.py
+  706  nano act3.py
+  707  python act3.py
+  708  nano act3.py
+  709  python act3.py
+  710  nano act3.py
+  711  python act3.py
+  712  nano act3.py
+  713  python act3.py
+  714  nano act3.py
+  715  ls
+  716  nano reaction
+  717  nano reaction.py
+  718  python reaction.py
+  719  nano reaction.py
+  720  python reaction.py
+  721  nano reaction.py
+  722  python reaction.py
+  723  nano reaction.py
+  724  nano act3.py
+  725  nano reaction.py
+  726  python reaction.py
+  727  nano reaction.py
+  728  python reaction.py
+  729  nano reaction.py
+  730  python reaction.py
+  731  nano reaction.py
+  732  python reaction.py
+  733  nano reaction.py
+  734  python reaction.py
+  735  python act3.py
+  736  nano act3.py
+  737  python act3.py
+  738  nano act3.py
+  739  python act3.py
+  740  nano act3.py
+  741  python act3.py
+  742  nano act3.py
+  743  python act3.py
+  744  cd
+  745  ls
+  746  source 4461/bin/activate
+  747  history > historico.txt
+  748  ls
+  749  nano historico.txt 
+  750  ls
+  751  cd dermat
+  752  ls
+  753  mkdir 4
+  754  ls
+  755  cd 4
+  756  sudo raspi-config
+  757  sudo i2cdetect -y 1
+  758  ls
+  759  cd Sel0337
+  760  ls
+  761  touch led_prat4.py
+  762  nano led_prat4.py 
+  763  ls
+  764  python led_prat4.py 
+  765  nano led_prat4.py 
+  766  python led_prat4.py 
+  767  nano led_prat4.py 
+  768  python led_prat4.py 
+  769  nano led_prat4.py 
+  770  python led_prat4.py 
+  771  sudo i2cdetect -y 1
+  772  python led_prat4.py 
+  773  sudo i2cdetect -y 1
+  774  python led_prat4.py 
+  775  nano led_prat4.py 
+  776  python led_prat4.py 
+  777  nano led_prat4.py 
+  778  python led_prat4.py 
+  779  nano led_prat4.py 
+  780  python led_prat4.py 
+  781  ls
+  782  cd Sel0337/
+  783  cd
+  784  cd Sel0337/
+  785  ls
+  786  nano led_prat4.py 
+  787  hostname -i
+  788  sudo rasoi-config
+  789  sudo raspi-config
+  790  sudo i2cdetect -y 1
+  791  sudo apt-get install i2c-tools python3-smbus
+  792  cd
+  793  ls
+  794  cd dermat
+  795  ls
+  796  mkdir prat4
+  797  ks
+  798  ls
+  799  cd prat4
+  800  ls
+  801  nano tut2
+  802  python tut2.py
+  803  mkdir tut2.py
+  804  nano tut2
+  805  nano tut2.py
+  806  rm tut2.py
+  807  cd ..
+  808  rmdir prat4
+  809  cd prat4
+  810  rm tut2
+  811  rm tut2.py
+  812  rmdir tut2.py
+  813  ls
+  814  nano tut2.py
+  815  python tut2.py
+  816  cd
+  817  pwd
+  818  ls
+  819  sudo rpi-update cac01bed1223743104cb2a4103605f269f207b1a#6.1.54
+  820  nano pisca
+  821  ls
+  822  nano pisca.sh
+  823  chmod +x blink.sh
+  824  chmod +x pisca.sh
+  825  ls
+  826  touch pisca.sh 
+  827  ls
+  828  nano pisca.sh 
+  829  cd dermat
+  830  ls
+  831  mkdir prat5
+  832  cd prat5
+  833  sudo rpi-update cac01bed1224743104cb2a4103605f269f207b1a #6.1.54
+  834  nano blink.sh
+  835  ls
+  836  nano blink.py
+  837  ls
+  838  nano blink.py
+  839  chmod +x blink.py
+  840  ./blink.py
+  841  nano blink.py
+  842  ./blink.py
+  843  nano blink.py
+  844  ./blink.py
+  845  nano blink.py
+  846  chmod +x blink.py
+  847  python blink.py
+  848  cd..
+  849  ls
+  850  cd ..
+  851  ls
+  852  nano blink_gpiozero.py
+  853  cd prat5
+  854  nano blink.py
+  855  ./blink.py
+  856  chmod +x blink.py
+  857  ./blink.py
+  858  nano blink.py
+  859  ./blink.py
+  860  python blink.py
+  861  chmod +x blink.py
+  862  ./blink.py
+  863  nano blink.p 864  ./blink.py
+  865  cd ..
+  866  ls
+  867  python LED.py
+  868  nano LED.py
+  869  python LED.py
+  870  cd prat5
+  871  nano blink.py
+  872  cd ..
+  873  python LED.py
+  874  cd prat5
+  875  nano blink.py
+  876  python blink.py
+  877  cd ..
+  878  nano LED.py
+  879  ls
+  880  nano reaction.py
+  881  cd prat5
+  882  nano blink.py
+  883  cd ..
+  884  nano reaction.py
+  885  cd prat5
+  886  nano blink.py
+  887  ./blink.py
+  888  python blink.py
+  889  nano blink.py
+  890  python blink.py
+  891  cd ..
+  892  nano reaction.py
+  893  cd prat5
+  894  nano blink.py
+  895  python blink.py
+  896  nano blink.py
+  897  python blink.py
+  898  nano blink.py
+  899  python blink.py
+  900  ./blink.py
+  901  chmod +x blink.py
+  902  ./blink.py
+  903  nano blink.py
+  904  ./blink.py
+  905  nano blink.service
+  906  ls
+  907  sudo cp blink.service /lib/systemd/system/
+  908  sudo systemctl start blink
+  919  nano pisca.sh
+  920  ./pisca.sh
+  921  chmod +x pisca.sh
+  922  ./pisca.sh
+  923  chmod +x pisca.sh
+  924  ./pisca.sh
+  925  ls /sys/class/gpio
+  926  nano pisca.sh 
+  927  chmod + pisca.sh
+  928  chmod +x pisca.sh
+  929  ./pisca.sh
+  930  nano pisca.sh 
+  931  chmod +x pisca.sh
+  932  ./blink.sh
+  933  ./pisca.sh
+  934  touch pisca.service
+  935  nano pisca.service 
+  936  sudo cp pisca.service /lib/systemd/system/
+  937  sudo systemctl start pisca
+  938  sudo systemctl stop pisca
+  939  sudo systemctl enable pisca
+  940  sudo systemctl disable pisca
+  941  sudo systemctl stop pisca
+  942  sudo systemctl enable pisca
+  943  sudo systemctl disable pisca
+  944  ls
+  945  nano blink_gpiozero.py 
+  946  blink_gpiozero.py 
+  947  python blink_gpiozero.py 
+  948  touch  blink_gpiozero.system
+  949  nano blink_gpiozero.system
+  950  sudo cp blink_gpiozero.system /lib/systemd/system/
+  951  sudo systemctl start blink_gpiozero
+  952  sudo cp blink_gpiozero.service  /lib/systemd/system/
+  953  nano blink_gpiozero.system
+  954  nano blink_gpiozero.service
+  955  sudo cp blink_gpiozero.service  /lib/systemd/system/
+  956  sudo systemctl start blnk_gpiozero
+  957  sudo systemctl start blink_gpiozero
+  958  nano blink_gpiozero.system
+  959  nano blink_gpiozero.service
+  960  sudo systemctl start blink_gpiozero
+  961  sudo cp blink_gpiozero.service /lib/systemd/system/
+  962  sudo systemctl start blink_gpiozero
+  963  systemctl daemon-reload
+  964  sudo  systemctl daemon-reload
+  965  sudo systemctl start blink_gpiozero
+  966  sudo systemctl stop blink_gpiozero
+  967  sudo systemctl enable blink_gpiozero
+  968  ls
+  969  cat 4461
+  970  cd 4461
+  971  ls
+  972  nano blink_rpigpio.py 
+  973  cd
+  974  ls
+  975  cd Sel0337/
+  976  ls
+  977  nano pwm_led.py 
+  978  cd
+  979  ls
+  980  nano blink_gpiozero.py
+  981  python blink_gpiozero.py 
+  982  cd
+  983  cd Sel0337/
+  984  ls
+  985  python pwm_led.py 
+  986  sudo systemctl stop blink_gpiozero
+  987  nano blink_gpiozero
+  988  ls
+  989  nano blink_gpiozero.service
+  990  ls
+  991  touch pratica5.txt
+  992  ls
+  993  history > pratica5.txt 
